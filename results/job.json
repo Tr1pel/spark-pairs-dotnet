@@ -1,0 +1,32 @@
+{
+  "application_id": "local-1797769821176",
+  "job_id": 1,
+  "sql_execution_id": "2",
+  "stages": [
+    {
+      "id": 2,
+      "parents": [],
+      "tasks": 2
+    },
+    {
+      "id": 3,
+      "parents": [],
+      "tasks": 2
+    },
+    {
+      "id": 4,
+      "parents": [
+        2,
+        3
+      ],
+      "tasks": 2
+    },
+    {
+      "id": 5,
+      "parents": [
+        4
+      ],
+      "tasks": 2
+    }
+  ]
+}

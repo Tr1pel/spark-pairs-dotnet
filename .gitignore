@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+.spark-events/
+.venv/
+__pycache__/
